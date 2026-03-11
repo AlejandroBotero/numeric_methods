@@ -36,7 +36,7 @@ Es un método iterativo para resolver sistemas $Ax = b$. A diferencia del métod
 
 La fórmula de actualización para el componente $i$ en la iteración $k+1$ es:
 
-x_i^{(k+1)} = \frac{1}{a_{ii}} \left( b_i - \sum_{j < i} a_{ij} x_j^{(k+1)} - \sum_{j > i} a_{ij} x_j^{(k)} \right)
+$$x_i^{(k+1)} = \frac{1}{a_{ii}} \left( b_i - \sum_{j < i} a_{ij} x_j^{(k+1)} - \sum_{j > i} a_{ij} x_j^{(k)} \right)$$
 
 ## Diferenciación Numérica
 
